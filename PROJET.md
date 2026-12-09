@@ -13,4 +13,4 @@
 | Construire | `pnpm build-only` (dossier `dist/`, voir README) |
 
 ## Stories réalisées
-_(aucune pour l'instant)_
+- #1 Extension météo (free)
