@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "MON EXTENSION METEO",
+  "short_name": "MON EXTENSION METEO",
+  "version": "0.1.0",
+  "description": "",
+  "action": {
+    "default_title": "MON EXTENSION METEO",
+    "default_popup": "index.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "scripts": [
+      "background.js"
+    ],
+    "type": "module"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "mon-extension-meteo@extensions.local",
+      "strict_min_version": "128.0"
+    }
+  }
+}
